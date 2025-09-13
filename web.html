@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vignesh Website</title>
+    <link rel="stylesheet" href="web.css">
+</head>
+<body>
+    <!--nav bar starting -->
+    <div class="nav-container">
+        <div class="nav">
+           <H1 class="logo"><span>V</span>IGNESH</H1>
+            <ul class="list" >
+                <li><a href="#home" class="hide" >HOME</a></li>
+                <li><a href="#about" class="hide" >ABOUT US</a></li>
+                <li><a href="#skills" class="hide" >SKILLS</a></li>
+                 <li><a href="#education" class="hide" >EDUCATION</a></li>
+                <li><a href="#project" class="hide" >PROJECT</a></li>
+                <li><a href="#contact" class="hide" >CONTACT</a></li>
+                <div class="menudiv">
+                 <li onclick="sidebar()"><a href="#" class="menu-bar">≡</a></li>
+                </div>
+            </ul>
+        
+            <ul class="sidebar"  id="close">
+                <li onclick=hidderbar()><a href="#" class="close">✕</a></li>
+                <li><a href="#home" >HOME</a></li>
+                <li><a href="#about">ABOUT US</a></li>
+                <li><a href="#skills">SKILLS</a></li>
+                 <li><a href="#education">EDUCATION</a></li>
+                <li><a href="#project">PROJECT</a></li>
+                <li><a href="#contact">CONTACT</a></li>
+
+            </ul>
+        </div>
+        
+        
+    </div>
+    <script>
+      function sidebar(){
+        const sidebar = document.querySelector('.sidebar')
+        sidebar.style.display='flex'
+      }
+      function hidderbar(){
+         const sidebar = document.querySelector('.sidebar')
+        sidebar.style.display='none'
+
+      }
+    </script>
+    
+    <!--nav bar Ending-->
+    <!--Home section start-->
+    <div class="home-container" id="home">
+        <div class="head">
+            <h3 class="h2">HELLO I'm</h3>
+            <h1 class="h1">M VIGNESH</h1>
+            <h3 class="h3">FRONTEND DEVELOPER</h3>
+            <p class="p">I am a Frontend Developer. <br> I can provide clean code and pixel perfect design. <br> I also make the website more & more interactive with web animations.</p>
+    
+            <button class="btn">HIRE ME</button>
+        </div>
+        <div class="photo">
+            <img src="vignesh.jpg" alt="photo" class="profile">
+        </div>
+    </div>
+    <!--Home section end-->
+    <!--About section start-->
+    <div class="about-container" id="about">
+        <div class="about">
+            <img src="vignesh.jpg" alt="vignesh" width="400px" class="img-about" >
+        </div>
+        <div class="para">
+            <P class="p"><span class="span-about">About Me</span> <br>
+                I’m a passionate Front-End Developer with a strong focus on creating clean, responsive, and user-friendly web interfaces. I enjoy turning ideas into interactive experiences using modern web technologies like HTML, CSS, JavaScript, and frameworks such as React. My goal is to build digital products that are not only functional but also visually appealing.</P>
+        </div>
+    </div>
+    <!--About section end-->
+    <!--skills section start-->
+    <div class="skill-container " id="skills">
+        <div class="skills">
+            <h1>Skills</h1>
+        </div>
+        <div class="div">
+            
+            <div class="card">
+                <img src="html.png" alt="" height="30px" > 
+               <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Consectetur, fugiat?</p>
+    
+               <button class="skill-btn">read more</button>
+            </div>
+            
+            <div class="card">
+                <img src="css.png" alt="" height="30px">
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis, esse!
+                </p>
+                <button class="skill-btn">read more</button>
+            </div>
+            <div class="card">
+                <img src="js.png" alt="" height="30px">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Officia, atque.</p>
+                <button class="skill-btn">read more</button>
+            </div>
+            <div class="card">
+                <img src="excl.webp" alt="" height="30px">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Similique, nostrum?</p>
+                <button class="skill-btn">read more</button>
+            </div>
+            <div class="card">
+                <img src="ms.webp" alt="" height="30px">
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure, natus.</p>
+                <button class="skill-btn">read more</button>
+            </div>
+            <div class="card">
+                <button class="skill-btn">read more</button>
+            </div>
+            <div class="card">
+                <button class="skill-btn">read more</button>
+            </div>
+            <div class="card">
+                <button class="skill-btn">read more</button>
+            </div>
+        </div>
+       
+
+       
+
+    </div>
+    <!--skills section end-->
+    <!--EDUCATION SECTION START-->
+    <div class="education-container" id="education">
+        <h1>Education</h1>
+    </div>
+    <!--Education section End-->
+    <!--Project section start-->
+    <div class="project-container" id="project">
+        <div class="project">
+            <iframe src="https://vigneshcse16.neocities.org/calculator/html" frameborder="0"></iframe>
+        </div>
+        <div class="projectdiv">
+            <h1>Calculator</h1>
+            <p>This is a simple calculator web application built using HTML, CSS, and JavaScript. It allows users to perform basic arithmetic operations such as addition, subtraction, multiplication, and division. The calculator features a user-friendly interface with buttons for digits and operations, and it displays the results in real-time as users input their calculations.</p>
+            <button class="project-btn"><a href="#">More
+            </a></button>
+        </div>
+    </div>
+     <!--Project section end-->
+     <!--Contact section start-->
+     <div class="contact-container" id="contact">
+        <div class="contact-left">
+            <h1 class="contact">CONTACT US</h1>
+            <div class="contact-my">
+                <P class="pp">PHONE NUMBER:</P>
+                <p class="pp">9080423228</p>
+            </div>
+            <div class="contact-my"><p class="pp">E-mail</p>
+            <p class=""><a href="vigneshmuniyappan2005@gmail.com">vigneshmuniyappan2005@gmail.com</a></p></div>
+           
+        </div>
+        <div class="contact-right">
+            <form action="">
+                <table>
+                    <tr>
+                        <td><h3>CONTACT US</h3></td>
+                    </tr>
+            <tr>
+                <td><input type="text" placeholder="Enter your Name"></td>
+            </tr>
+            <tr>
+                <td><input type="email" placeholder="Enter valied mail"></td>
+            </tr>
+            <tr>
+               <td> <textarea name="textarea" id="" rows="5" cols="60"></textarea></td>
+            </tr>
+            <tr>
+                <td ><input class="submit-btn" type="submit"></td>
+            </tr>
+                </table>
+            </form>
+        
+        </div>
+     </div>
+     <!--Contact section end-->
+
+</body>
+</html>
